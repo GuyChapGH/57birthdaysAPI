@@ -37,6 +37,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    # local app
+    'notify',
 ]
 
 MIDDLEWARE = [
@@ -78,6 +80,10 @@ DATABASES = {
         'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
+
+# Set AUTH_USER_MODEL before first migration
+
+AUTH_USER_MODEL = "notify.User"
 
 
 # Password validation
